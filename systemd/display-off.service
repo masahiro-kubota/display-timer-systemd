@@ -1,0 +1,9 @@
+[Unit]
+Description=Turn off display (DPMS off)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/xset dpms force off
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/home/masa/.Xauthority
+
